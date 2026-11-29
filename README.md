@@ -2,6 +2,8 @@
 
 A minimal, offline-first group expense tracking and settlement application built for five friends following their trip to Goa.
 
+![Trip Splitter Application Preview](preview.png)
+
 ## How to Install and Run
 
 ### Prerequisites
